@@ -1041,6 +1041,7 @@ Allow: /great-people/sachidananda-routray/
 Allow: /great-people/sadhana-shivdasani-timeless-beauty-and-trendsetter-indian-cinema/
 Allow: /great-people/saeed-akhtar-mirza/
 Allow: /great-people/sahib-singh-verma/
+Allow: /great-people/sajjad-zaheer-urdu-writer-who-helped-shape-progressive-writers-movement-india/
 Allow: /great-people/salil-chowdhury/
 Allow: /great-people/salman-rushdie/
 Allow: /great-people/sam-manekshaw/
