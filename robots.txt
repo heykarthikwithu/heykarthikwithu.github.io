@@ -55,6 +55,7 @@ Allow: /articles/bangalore-chikmagalur-solo-trip-plan/
 Allow: /articles/bangalore-chitradurga-solo-trip-plan-complete-itinerary/
 Allow: /articles/bangalore-coorg-solo-itinerary-tips-peaceful-getaway/
 Allow: /articles/bangalore-dandeli-solo-trip-plan-adventure-itinerary/
+Allow: /articles/bangalore-devarayanadurga-one-day-hill-and-temple-trip/
 Allow: /articles/bangalore-dharmasthala-solo-trip-plan-route-guide/
 Allow: /articles/bangalore-gandikota-trip-plan/
 Allow: /articles/bangalore-ghati-short-trip-guide-one-day-itinerary/
