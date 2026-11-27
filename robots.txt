@@ -555,6 +555,7 @@ Allow: /articles/pi-day-celebration-science-experiment-children/
 Allow: /articles/pigeonbot-first-robot-can-bend-its-wings-real-bird/
 Allow: /articles/ping-pong-ball-hovercraft-science-experiment-children/
 Allow: /articles/piri-reis-map-16th-century-map-showing-antarctica-without-ice/
+Allow: /articles/poornam-boorelu-traditional-andhra-sweet-recipe-jaggery-and-chana-dal/
 Allow: /articles/possible-reasons-you-feel-tired-all-time/
 Allow: /articles/powerful-connection-between-mental-and-physical-wellbeing/
 Allow: /articles/precautions-while-travelling-during-coronavirus-times/
