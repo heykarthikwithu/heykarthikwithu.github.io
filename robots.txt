@@ -1225,6 +1225,7 @@ Allow: /quick-read/chicken-and-pearl/
 Allow: /quick-read/cinderella/
 Allow: /quick-read/clever-bat/
 Allow: /quick-read/clever-rabbit/
+Allow: /quick-read/clock-stopped-moral-story-about-time-management/
 Allow: /quick-read/comet-which-twice-everests-size-heading-toward-earth/
 Allow: /quick-read/controlling-anger/
 Allow: /quick-read/crane-and-crab/
