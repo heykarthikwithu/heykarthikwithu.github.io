@@ -71,6 +71,7 @@ Allow: /articles/bangalore-kochi-road-trip-2-3-days-itinerary-solo-riders-and-fa
 Allow: /articles/bangalore-kodaikanal-solo-trip-plan/
 Allow: /articles/bangalore-kolli-hills-solo-nature-retreat-road-trip-guide-riders-and-nature-lovers/
 Allow: /articles/bangalore-kollur-solo-trip-plan-complete-travel-guide/
+Allow: /articles/bangalore-kotilingeshwara-temple-one-day-spiritual-trip-guide/
 Allow: /articles/bangalore-kudremukh-solo-trip-travel-guide-tips/
 Allow: /articles/bangalore-kukke-subramanya-trip-plan-complete-travel-guide/
 Allow: /articles/bangalore-lepakshi-solo-trip-plan-temple-guide/
